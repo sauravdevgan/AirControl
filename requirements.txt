@@ -1,0 +1,11 @@
+fastapi>=0.115.0,<1.0
+uvicorn[standard]>=0.34.0,<1.0
+pydantic>=2.10.0,<3.0
+mediapipe==0.10.33
+opencv-contrib-python>=4.10.0,<5.0
+numpy>=2.0.0,<3.0
+PyAutoGUI==0.9.54
+Pillow>=10.0.0,<14.0
+pycaw==20260927; sys_platform == "win32"
+pywin32>=310; sys_platform == "win32"
+comtypes>=1.4.0; sys_platform == "win32"
